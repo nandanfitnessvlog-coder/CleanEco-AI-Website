@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Features | CleanEco waste pickup</title>
+  <meta name="description" content="See what CleanEco does: booking by message, driver assignment, live tracking, waste segregation, an admin dashboard and chat bots.">
+  <meta name="theme-color" content="#16a34a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CleanEco">
+  <meta property="og:title" content="CleanEco features">
+  <meta property="og:description" content="Booking, driver assignment, live tracking and sorted waste, from one message.">
+  <!-- Once the domain is known, add og:url and og:image (absolute URLs, 1200x630 PNG or JPG) -->
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script defer src="js/config.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container stack">
+      <h1>Everything between your message and a clean doorstep</h1>
+      <p class="lead">What CleanEco does for the people who book, the drivers who collect, and the team that runs it.</p>
+      <div data-service-notice></div>
+    </div>
+  </section>
+
+  <!-- Text and mockups come from featureGroups in js/data.js -->
+  <div class="feature-groups" data-render="groups"></div>
+
+  <section class="section">
+    <div class="container narrow">
+      <div class="section-head reveal">
+        <h2>Old way vs CleanEco</h2>
+      </div>
+      <table class="compare reveal">
+        <thead><tr><td></td><th scope="col">Old way</th><th scope="col">CleanEco</th></tr></thead>
+        <tbody data-render="comparison"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section section-dark final-cta">
+    <div class="container stack text-center">
+      <h2>Try it with one message</h2>
+      <p class="lead">Tell us what you have and we will take it from there.</p>
+      <div data-contact="whatsapp,messenger,instagram" data-label="Book on WhatsApp"></div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

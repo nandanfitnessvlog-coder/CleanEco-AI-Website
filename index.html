@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CleanEco | Book a waste pickup on WhatsApp</title>
+  <meta name="description" content="Book a waste pickup from your doorstep on WhatsApp. Tell CleanEco what you have, a driver is assigned, and your waste is picked up and sorted.">
+  <meta name="theme-color" content="#16a34a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CleanEco">
+  <meta property="og:title" content="Clean streets start at your doorstep">
+  <meta property="og:description" content="Book a waste pickup on WhatsApp. No app needed, 11 waste types, location optional.">
+  <!-- Once the domain is known, add og:url and og:image (absolute URLs, 1200x630 PNG or JPG) -->
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script defer src="js/config.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+<main id="main">
+
+  <section class="hero">
+    <div class="container split">
+      <div class="stack">
+        <h1>Clean streets start at your doorstep</h1>
+        <p class="lead">CleanEco is a waste pickup service you book with a WhatsApp message.</p>
+        <div class="hero-actions">
+          <div data-contact="whatsapp" data-label="Book on WhatsApp"></div>
+          <a class="btn btn-outline" href="#features">See Features</a>
+        </div>
+        <ul class="chips">
+          <li>No app needed</li>
+          <li>Location optional</li>
+          <li>11 waste types</li>
+          <li>Independent houses only</li>
+        </ul>
+        <div data-service-notice></div>
+      </div>
+      <figure class="device">
+        <div class="phone">
+          <div class="screen" role="img" aria-label="Example chat: a customer asks for a pickup, chooses plastic as the waste type, skips sharing a location pin, and is told a driver has been assigned.">
+            <div class="chat" aria-hidden="true">
+              <div class="chat-head"><img src="assets/logo.png" alt="" width="32" height="32"><span>CleanEco</span></div>
+              <div class="chat-body">
+                <p class="msg msg-out">Hi, I need a pickup</p>
+                <p class="msg">Sure. What type of waste is it?</p>
+                <p class="msg msg-out">Plastic, two bags</p>
+                <p class="msg">Thanks. You can share a location pin, or skip and type your address.</p>
+                <p class="msg msg-out">Skip. I'll type it</p>
+                <p class="msg">Got it. A driver has been assigned to your pickup.</p>
+              </div>
+              <div class="chat-input">Message</div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Example booking chat</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- DRAFT COPY: the four problem cards were not in SITE_HANDOFF.md -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Getting rid of waste is harder than it should be</h2>
+      </div>
+      <div class="grid grid-4">
+        <article class="card reveal"><h3>Mixed waste</h3><p>When everything goes in one bag, less of it can be recycled.</p></article>
+        <article class="card reveal"><h3>Roadside dumping</h3><p>Waste with nowhere to go ends up on streets and empty plots.</p></article>
+        <article class="card reveal"><h3>Unclear rules</h3><p>It is hard to know which bin an item belongs in.</p></article>
+        <article class="card reveal"><h3>Awkward items</h3><p>Old electronics and debris do not fit a normal household bin.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>How it works</h2>
+        <p class="lead">Four steps, starting with one message.</p>
+      </div>
+      <div class="grid grid-4" data-render="steps"></div>
+    </div>
+  </section>
+
+  <section class="section section-white" id="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Key features</h2>
+      </div>
+      <div class="grid grid-3" data-render="features" data-limit="6"></div>
+      <p class="section-more"><a class="btn btn-outline" href="features.html">See all features</a></p>
+    </div>
+  </section>
+
+  <!-- DRAFT COPY: driver and admin benefits need checking against the real app -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Who it's for</h2>
+        <p class="lead">One pickup, seen from three sides.</p>
+      </div>
+      <div data-tabs>
+        <div role="tablist" aria-label="Who it's for">
+          <button type="button" role="tab" id="tab-customers" aria-controls="panel-customers" aria-selected="true">Customers</button>
+          <button type="button" role="tab" id="tab-drivers" aria-controls="panel-drivers" aria-selected="false">Drivers</button>
+          <button type="button" role="tab" id="tab-admins" aria-controls="panel-admins" aria-selected="false">Admins</button>
+        </div>
+
+        <div class="split audience" role="tabpanel" id="panel-customers" aria-labelledby="tab-customers">
+          <div class="stack">
+            <h3>Book without leaving your chat</h3>
+            <ul class="check-list">
+              <li>Book by sending a WhatsApp message</li>
+              <li>No app to install</li>
+              <li>Choose from 11 waste types</li>
+              <li>Decide whether to share your location</li>
+            </ul>
+          </div>
+          <figure class="device">
+            <div class="phone phone-short">
+              <div class="screen">
+                <div class="mock" aria-hidden="true">
+                  <p class="mock-title">Your pickup</p>
+                  <p class="mock-row"><span>Plastic</span><span class="badge badge-blue">Blue bin</span></p>
+                  <p class="mock-row mock-done">Message received</p>
+                  <p class="mock-row mock-done">Waste type noted</p>
+                  <p class="mock-row mock-done">Driver assigned</p>
+                  <p class="mock-row">Picked up and sorted</p>
+                </div>
+              </div>
+            </div>
+            <figcaption>Illustration: a customer's pickup</figcaption>
+          </figure>
+        </div>
+
+        <div class="split audience" role="tabpanel" id="panel-drivers" aria-labelledby="tab-drivers">
+          <div class="stack">
+            <h3>Know the job before you arrive</h3>
+            <ul class="check-list">
+              <li>See the pickups assigned to you</li>
+              <li>Know the waste type in advance</li>
+              <li>Get the address or location for each stop</li>
+              <li>Mark a pickup as done</li>
+            </ul>
+          </div>
+          <figure class="device">
+            <div class="phone phone-short">
+              <div class="screen">
+                <div class="mock" aria-hidden="true">
+                  <p class="mock-title">My pickups</p>
+                  <p class="mock-row"><span>Stop A</span><span class="badge badge-blue">Paper</span></p>
+                  <p class="mock-row"><span>Stop B</span><span class="badge badge-green">Garden</span></p>
+                  <p class="mock-row"><span>Stop C</span><span class="badge">E-waste</span></p>
+                  <p class="mock-button">Mark as picked up</p>
+                </div>
+              </div>
+            </div>
+            <figcaption>Illustration: a driver's list</figcaption>
+          </figure>
+        </div>
+
+        <div class="split audience" role="tabpanel" id="panel-admins" aria-labelledby="tab-admins">
+          <div class="stack">
+            <h3>Keep every request in view</h3>
+            <ul class="check-list">
+              <li>See booking requests together</li>
+              <li>Assign a driver to each pickup</li>
+              <li>Follow a pickup from request to sorting</li>
+              <li>Keep waste types consistent across bookings</li>
+            </ul>
+          </div>
+          <figure class="device">
+            <div class="laptop">
+              <div class="screen">
+                <div class="mock" aria-hidden="true">
+                  <p class="mock-title">Pickup requests</p>
+                  <p class="mock-row"><span>Request A</span><span class="mock-wide">Plastic</span><span class="badge">New</span></p>
+                  <p class="mock-row"><span>Request B</span><span class="mock-wide">Metal</span><span class="badge badge-blue">Assigned</span></p>
+                  <p class="mock-row"><span>Request C</span><span class="mock-wide">Garden</span><span class="badge badge-green">Sorted</span></p>
+                </div>
+              </div>
+            </div>
+            <figcaption>Illustration: an admin's overview</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Know your bins</h2>
+        <p class="lead">Six of the 11 waste types. Bin colours can vary by city.</p>
+      </div>
+      <div class="grid grid-3" data-render="waste" data-featured></div>
+      <p class="section-more"><a class="btn btn-outline" href="waste-guide.html">Open the Waste Guide</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container narrow">
+      <div class="section-head reveal">
+        <h2>Common questions</h2>
+      </div>
+      <div data-render="faqs" data-limit="4"></div>
+      <p class="section-more"><a class="btn btn-outline" href="faq.html">Read all FAQs</a></p>
+    </div>
+  </section>
+
+  <section class="section section-dark final-cta">
+    <div class="container stack text-center">
+      <h2>Ready for a pickup?</h2>
+      <p class="lead">Send us a message and tell us what you have.</p>
+      <div data-contact="whatsapp,messenger,instagram" data-label="Book on WhatsApp"></div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

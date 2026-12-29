@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact CleanEco | Message us or book a pickup</title>
+  <meta name="description" content="Contact CleanEco by WhatsApp, or fill in a short form that opens WhatsApp with your message ready to send.">
+  <meta name="theme-color" content="#16a34a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CleanEco">
+  <meta property="og:title" content="Contact CleanEco">
+  <meta property="og:description" content="Message us to book a pickup or ask a question.">
+  <!-- Once the domain is known, add og:url and og:image (absolute URLs, 1200x630 PNG or JPG) -->
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script defer src="js/config.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container stack">
+      <h1>Talk to us</h1>
+      <p class="lead">Book a pickup or ask a question. Choose whichever is easiest.</p>
+      <div data-service-notice></div>
+    </div>
+  </section>
+
+  <!-- Usernames, phone, email, hours, areas and map city come from js/config.js. Empty ones are hidden. -->
+  <section class="section section-white guide">
+    <div class="container">
+      <div class="channel-grid">
+        <article class="card channel-card" data-channel="whatsapp">
+          <span class="channel-icon channel-whatsapp" data-icon="whatsapp"></span>
+          <h2>WhatsApp</h2>
+          <p>The quickest way to book.</p>
+          <div data-contact="whatsapp" data-label="Message on WhatsApp"></div>
+        </article>
+        <article class="card channel-card" data-channel="messenger">
+          <span class="channel-icon channel-messenger" data-icon="messenger"></span>
+          <h2>Facebook</h2>
+          <p>Chat with us on Messenger.</p>
+          <div data-contact="messenger" data-label="Message on Facebook"></div>
+        </article>
+        <article class="card channel-card" data-channel="instagram">
+          <span class="channel-icon channel-instagram" data-icon="instagram"></span>
+          <h2>Instagram</h2>
+          <p>Send us a direct message.</p>
+          <div data-contact="instagram" data-label="Message on Instagram"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split contact-split">
+      <div class="card">
+        <h2>Write a message</h2>
+        <p>This opens WhatsApp with your message filled in. You press send there.</p>
+        <form class="stack" data-contact-form>
+          <div class="sr-only" aria-hidden="true">
+            <label for="website">Website</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="property-type">Property type</label>
+            <select id="property-type" name="propertyType" required>
+              <option value="">Select property type</option>
+              <option value="independent-house">Individual Independent House (Single-family standalone)</option>
+              <option value="apartment">Apartment / Flat / Gated Community</option>
+              <option value="hotel-restaurant">Hotel / Resort / Hostel / PG / Restaurant / Cafe / Bakery</option>
+              <option value="medical">Hospital / Clinic / Medical Centre / Lab / Pharmacy</option>
+              <option value="commercial">Office / Shop / Mall / Commercial Building</option>
+              <option value="educational-institutional">School / College / University / Government / Institutional</option>
+              <option value="industrial-construction">Factory / Industry / Warehouse / Construction Site</option>
+            </select>
+            <span class="field-hint">Only individual independent houses are eligible for household pickup.</span>
+          </div>
+          <div class="field-warning" data-property-warning role="alert" hidden>
+            CleanEco currently provides household waste collection exclusively for individual independent houses. We cannot accept bookings for apartments, commercial, medical, industrial, or institutional properties. Please contact an authorised municipal or commercial waste management provider for your property.
+          </div>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone (optional)</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="20">
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" maxlength="1000" required></textarea>
+          </div>
+          <div class="consent">
+            <input id="no-prohibited-waste" name="noProhibitedWaste" type="checkbox" required>
+            <label for="no-prohibited-waste">I confirm my waste does not include biomedical, medical, pharmaceutical, chemical, industrial hazardous, or other prohibited waste.</label>
+          </div>
+          <div class="consent">
+            <input id="consent" name="consent" type="checkbox" required>
+            <label for="consent">I agree to the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a></label>
+          </div>
+          <button class="btn btn-whatsapp" type="submit" value="whatsapp"><span data-icon="whatsapp"></span>Open WhatsApp</button>
+          <p class="form-status" data-form-status></p>
+        </form>
+      </div>
+      <div class="stack">
+        <h2>Contact details</h2>
+        <ul class="detail-list" data-details></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-white" data-map>
+    <div class="container">
+      <div class="section-head">
+        <h2>Where we work</h2>
+      </div>
+      <div class="map-box" data-map-box>
+        <span class="card-icon" data-icon="pin"></span>
+        <p>The map comes from Google, which may set cookies when it loads.</p>
+        <button class="btn btn-outline" type="button">Show map</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

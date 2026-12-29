@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ | CleanEco waste pickup questions</title>
+  <meta name="description" content="Answers about booking a CleanEco pickup, sharing your location, payments and fines, drivers and privacy.">
+  <meta name="theme-color" content="#16a34a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CleanEco">
+  <meta property="og:title" content="CleanEco FAQ">
+  <meta property="og:description" content="Answers about booking, location, payments, drivers and privacy.">
+  <!-- Once the domain is known, add og:url and og:image (absolute URLs, 1200x630 PNG or JPG) -->
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script defer src="js/config.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container stack">
+      <h1>Frequently asked questions</h1>
+      <p class="lead">Search for a word, or browse by topic.</p>
+      <div data-service-notice></div>
+    </div>
+  </section>
+
+  <section class="section section-white guide">
+    <div class="container narrow" data-faq-search>
+      <div class="field">
+        <label for="faq-search">Search questions</label>
+        <input id="faq-search" type="search" placeholder="Try location or fine" autocomplete="off">
+      </div>
+      <p class="filter-count" data-filter-count role="status"></p>
+      <section class="faq-group" id="booking" aria-labelledby="booking-title">
+        <h2 id="booking-title">Booking</h2>
+        <div data-render="faqs" data-group="Booking"></div>
+      </section>
+      <section class="faq-group" id="location" aria-labelledby="location-title">
+        <h2 id="location-title">Location</h2>
+        <div data-render="faqs" data-group="Location"></div>
+      </section>
+      <section class="faq-group" id="payments-and-fines" aria-labelledby="payments-and-fines-title">
+        <h2 id="payments-and-fines-title">Payments and Fines</h2>
+        <div data-render="faqs" data-group="Payments and Fines"></div>
+      </section>
+      <section class="faq-group" id="drivers" aria-labelledby="drivers-title">
+        <h2 id="drivers-title">Drivers</h2>
+        <div data-render="faqs" data-group="Drivers"></div>
+      </section>
+      <section class="faq-group" id="privacy" aria-labelledby="privacy-title">
+        <h2 id="privacy-title">Privacy</h2>
+        <div data-render="faqs" data-group="Privacy"></div>
+      </section>
+      <div class="card" data-filter-empty hidden>
+        <h2>No match found</h2>
+        <p>Try another word, or message us below.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark final-cta">
+    <div class="container stack text-center">
+      <h2>Still have a question?</h2>
+      <p class="lead">Message us on WhatsApp and we will help.</p>
+      <div data-contact="whatsapp" data-message="Hi CleanEco, I have a question." data-label="Message us on WhatsApp"></div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

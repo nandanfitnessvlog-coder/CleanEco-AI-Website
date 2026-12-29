@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works | CleanEco waste pickup</title>
+  <meta name="description" content="See how a CleanEco pickup works for customers, drivers and admins, from the first WhatsApp message to a completed collection.">
+  <meta name="theme-color" content="#16a34a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CleanEco">
+  <meta property="og:title" content="How CleanEco works">
+  <meta property="og:description" content="From one WhatsApp message to a completed pickup, step by step.">
+  <!-- Once the domain is known, add og:url and og:image (absolute URLs, 1200x630 PNG or JPG) -->
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script defer src="js/config.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container stack">
+      <h1>How a pickup works</h1>
+      <p class="lead">One message starts it. Here is what happens next, whichever side you are on.</p>
+      <div data-service-notice></div>
+    </div>
+  </section>
+
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>The journey of a booking</h2>
+      </div>
+      <ol class="journey reveal" data-render="stages"></ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container narrow">
+      <div class="section-head reveal">
+        <h2>Step by step</h2>
+      </div>
+      <div data-tabs>
+        <div role="tablist" aria-label="Choose your role">
+          <button type="button" role="tab" id="tab-customers" aria-controls="panel-customers" aria-selected="true">For Customers</button>
+          <button type="button" role="tab" id="tab-drivers" aria-controls="panel-drivers" aria-selected="false">For Drivers</button>
+          <button type="button" role="tab" id="tab-admins" aria-controls="panel-admins" aria-selected="false">For Admins</button>
+        </div>
+        <div class="timeline-panel" role="tabpanel" id="panel-customers" aria-labelledby="tab-customers">
+          <ol class="timeline" data-render="timeline" data-role="customers"></ol>
+        </div>
+        <div class="timeline-panel" role="tabpanel" id="panel-drivers" aria-labelledby="tab-drivers">
+          <ol class="timeline" data-render="timeline" data-role="drivers"></ol>
+        </div>
+        <div class="timeline-panel" role="tabpanel" id="panel-admins" aria-labelledby="tab-admins">
+          <ol class="timeline" data-render="timeline" data-role="admins"></ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-white">
+    <div class="container split">
+      <div class="stack reveal">
+        <h2>Meet the bot</h2>
+        <p class="lead">It asks short questions and takes your booking in the chat.</p>
+        <ul class="check-list">
+          <li>Reply in your own words</li>
+          <li>Find out if your waste needs approval</li>
+          <li>Type an address or share a pin</li>
+        </ul>
+      </div>
+      <div data-mock="bot"></div>
+    </div>
+  </section>
+
+  <section class="section section-dark final-cta">
+    <div class="container stack text-center">
+      <h2>Start with a hello</h2>
+      <p class="lead">The bot will ask for the rest.</p>
+      <div data-contact="whatsapp,messenger,instagram" data-label="Book on WhatsApp"></div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

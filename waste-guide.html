@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waste guide | Which bin does it go in? | CleanEco</title>
+  <meta name="description" content="Search 11 types of household waste to find the right bin, see examples, and check which items need approval before pickup.">
+  <meta name="theme-color" content="#16a34a">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CleanEco">
+  <meta property="og:title" content="Which bin does it go in?">
+  <meta property="og:description" content="Search 11 waste types by item, bin colour or approval.">
+  <!-- Once the domain is known, add og:url and og:image (absolute URLs, 1200x630 PNG or JPG) -->
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script defer src="js/config.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container stack">
+      <h1>Which bin does it go in?</h1>
+      <p class="lead">Search for an item or browse all 11 waste types. Bin colours can vary by city, so follow your local rules if they differ.</p>
+      <div data-service-notice></div>
+    </div>
+  </section>
+
+  <section class="section section-white guide">
+    <div class="container" data-waste-filter>
+      <h2 class="sr-only">Waste types</h2>
+      <div class="guide-tools">
+        <div class="field">
+          <label for="waste-search">Search waste</label>
+          <input id="waste-search" type="search" placeholder="Try battery or cardboard" autocomplete="off">
+        </div>
+        <div class="filter-chips" role="group" aria-label="Filter waste types">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="everyday" aria-pressed="false">Everyday</button>
+          <button type="button" data-filter="approval" aria-pressed="false">Needs approval</button>
+        </div>
+      </div>
+      <p class="filter-count" data-filter-count role="status"></p>
+      <div class="grid grid-3" data-render="waste"></div>
+      <p class="section-more">Some items are never collected, including biomedical, hospital, pharmaceutical, chemical, industrial hazardous, and radioactive waste. <a href="#prohibited">See the full prohibited list</a> and <a href="terms.html#prohibited">Terms</a>.</p>
+      <div class="card filter-empty" data-filter-empty hidden>
+        <h3>No match found</h3>
+        <p>Try another word or filter, or send us a photo and ask.</p>
+        <div data-contact="whatsapp" data-label="Ask on WhatsApp" data-message="Hi CleanEco, which bin does this go in?"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Do and Don't</h2>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <h3>Do</h3>
+          <ul class="check-list">
+            <li>Keep wet and dry waste apart</li>
+            <li>Empty and rinse bottles and tins</li>
+            <li>Wrap broken glass and label it</li>
+            <li>Wrap sanitary waste separately</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <h3>Don't</h3>
+          <ul class="check-list cross-list">
+            <li>Mix food with paper or cardboard</li>
+            <li>Hand over medical, biomedical, or pharmaceutical waste</li>
+            <li>Include paints, solvents, pesticides, chemicals, or hazardous batteries</li>
+            <li>Burn waste or leave it by the road</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-white" id="prohibited">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Medical and hazardous waste not accepted</h2>
+        <p class="lead">CleanEco does not collect or process regulated medical, chemical, or hazardous waste. Please hand these over only to an authorised hazardous or biomedical waste provider.</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <h3>Medical &amp; biological waste</h3>
+          <ul class="check-list cross-list">
+            <li>Biomedical, hospital, clinical, and infectious medical waste</li>
+            <li>Used syringes, needles, and blood-contaminated materials</li>
+            <li>Laboratory waste, pharmaceutical waste, and expired medicines</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <h3>Chemical, industrial &amp; hazardous waste</h3>
+          <ul class="check-list cross-list">
+            <li>Chemical waste, toxic substances, and industrial hazardous waste</li>
+            <li>Pesticides and pesticide containers with residues</li>
+            <li>Paints, solvents, and batteries requiring specialised hazardous-waste handling</li>
+            <li>Radioactive waste and any other regulated hazardous waste</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Why segregation matters</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal"><h3>More gets recycled</h3><p>Clean, dry paper and plastic can be used again. Food stains often spoil them.</p></article>
+        <article class="card reveal"><h3>Safer for collectors</h3><p>Separating glass, sanitary and hazardous waste protects the people who handle it.</p></article>
+        <article class="card reveal"><h3>Less goes to landfill</h3><p>Food and garden waste can become compost. Buried in landfill, it gives off methane.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark final-cta">
+    <div class="container stack text-center">
+      <h2>Sorted and ready?</h2>
+      <p class="lead">Tell us what you have and book a pickup.</p>
+      <div data-contact="whatsapp,messenger,instagram" data-label="Book on WhatsApp"></div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "cleaneco-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CleanEco static website. No build step.",
+  "scripts": {
+    "dev": "npx --yes serve . -l 5050",
+    "start": "npm run dev"
+  }
+}
